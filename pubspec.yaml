@@ -1,0 +1,27 @@
+name: cow
+description: A new Flutter project.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.15.1 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_web_plugins:
+    sdk: flutter
+  card_swiper: 2.0.1
+  device_frame: 1.0.0
+  get: 4.6.1
+  flutter_markdown: 0.6.9
+  sizer: 2.0.15
+  url_launcher: 6.0.20
+  video_player: 2.3.0
+
+dev_dependencies:
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icons/
